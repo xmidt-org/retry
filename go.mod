@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/retry instead.
 module github.com/xmidt-org/retry
 
 go 1.24
